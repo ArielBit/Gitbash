@@ -1,0 +1,8 @@
+$git init
+$git confif --global user.name("ArielBit")
+$git config --global ussr.email("arielz36000@gmail.com")
+$git add .
+$git commit -m ("first")
+$git remote add set-url origin htpps://github.com/Arielbit/First.git
+$git branch -M master/main
+$git push origin -m master/main
